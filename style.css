@@ -61,16 +61,20 @@ article{
 }
 #kek{
     background-color: rgba(77, 77, 121, 0.342);
-    height: 40px;
+    height: fit-content;
     padding: 10px;
     align-content: center;
+    align-content: space-around;
 }
 a{
     text-decoration: none;
 }
-@media only screen and (max-width: 400px) {
-    body{
+@media only screen and (max-width: 450px) {
+    main{
+        padding: 0;
+        width: 100%;
         display: grid;
+        grid-template-columns: 1fr;
         grid-template-areas:
         'h'
         'n'
@@ -79,7 +83,8 @@ a{
         'ar';
     }
     #kek{
-        height: 300px;
+        height: fit-content;
+        padding: 20px 0;
     }
     #kek a{
         display: block;
